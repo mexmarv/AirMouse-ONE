@@ -6,6 +6,7 @@
   <img src="https://img.shields.io/badge/board-XIAO%20nRF52840%20Sense-53d3ff?style=flat-square&labelColor=0b0f19" alt="Board">
   <img src="https://img.shields.io/badge/link-Bluetooth%20LE%20HID-53d3ff?style=flat-square&labelColor=0b0f19" alt="Bluetooth">
   <img src="https://img.shields.io/badge/firmware-v1.0-f2d64b?style=flat-square&labelColor=0b0f19" alt="Firmware v1.0">
+  <img src="https://img.shields.io/badge/ring-V9%20printed%20%26%20tested-f2d64b?style=flat-square&labelColor=0b0f19" alt="Ring V9 printed and tested">
   <img src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-ff5fa2?style=flat-square&labelColor=0b0f19" alt="License">
 </p>
 
@@ -167,7 +168,7 @@ If upload can't find the board, double-tap the reset button to enter the bootloa
 |---|---|
 | Firmware v1.0 | ✅ tested on macOS: pointing, click, drag, no drift |
 | Windows / Android / iPad | ⏳ should work (standard HID), not tested yet |
-| Ring V9 | 🖨️ first print in progress |
+| Ring V9 | ✅ printed and tested |
 | Battery level | reports a fixed 100 % for now |
 
 ---
