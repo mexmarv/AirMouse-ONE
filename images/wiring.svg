@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <rect width="760" height="380" fill="#ffffff"/>
+  <text x="380" y="30" text-anchor="middle" font-size="18" font-weight="bold">AirMouse ONE wiring</text>
+
+  <!-- LiPo -->
+  <rect x="40" y="120" width="150" height="110" rx="10" fill="#f4f4f4" stroke="#333" stroke-width="2"/>
+  <text x="115" y="165" text-anchor="middle" font-weight="bold">LiPo 3.7 V</text>
+  <text x="115" y="185" text-anchor="middle" font-size="12">protected cell</text>
+  <circle cx="190" cy="140" r="5" fill="#d62828"/><text x="172" y="135" text-anchor="end" font-size="12" fill="#d62828">+ red</text>
+  <circle cx="190" cy="210" r="5" fill="#222"/><text x="172" y="225" text-anchor="end" font-size="12">− black</text>
+
+  <!-- Switch -->
+  <rect x="300" y="95" width="130" height="70" rx="6" fill="#f4f4f4" stroke="#333" stroke-width="2"/>
+  <text x="365" y="88" text-anchor="middle" font-weight="bold">Slide switch</text>
+  <text x="365" y="178" text-anchor="middle" font-size="12">SS-12D00 (SPDT)</text>
+  <circle cx="330" cy="140" r="5" fill="#333"/><text x="330" y="128" text-anchor="middle" font-size="11">1</text>
+  <circle cx="365" cy="140" r="5" fill="#333"/><text x="365" y="128" text-anchor="middle" font-size="11">COM</text>
+  <circle cx="400" cy="140" r="5" fill="#333"/><text x="400" y="128" text-anchor="middle" font-size="11">3</text>
+  <line x1="365" y1="140" x2="400" y2="118" stroke="#333" stroke-width="3"/>
+
+  <!-- XIAO -->
+  <rect x="520" y="90" width="200" height="200" rx="12" fill="#e8f1fb" stroke="#1d4e89" stroke-width="2"/>
+  <text x="620" y="125" text-anchor="middle" font-weight="bold">XIAO nRF52840 Sense</text>
+  <text x="620" y="145" text-anchor="middle" font-size="12">back side pads</text>
+  <rect x="595" y="270" width="50" height="22" rx="4" fill="#bbb" stroke="#333"/><text x="620" y="285" text-anchor="middle" font-size="11">USB-C</text>
+  <circle cx="540" cy="140" r="6" fill="#d62828"/><text x="552" y="175" font-size="13" fill="#d62828">BAT+</text>
+  <circle cx="540" cy="210" r="6" fill="#222"/><text x="552" y="215" font-size="13">BAT−</text>
+
+  <!-- wires -->
+  <path d="M190 140 C 250 140, 300 200, 365 150" fill="none" stroke="#d62828" stroke-width="3"/>
+  <path d="M400 140 L 540 140" fill="none" stroke="#d62828" stroke-width="3"/>
+  <path d="M190 210 L 540 210" fill="none" stroke="#222" stroke-width="3"/>
+
+  <text x="40" y="320" font-size="13">• Switch in the BAT+ line: ON = board powered and charging; OFF = battery fully disconnected.</text>
+  <text x="40" y="342" font-size="13">• No reverse-polarity protection on the XIAO: check red/black twice before soldering.</text>
+  <text x="40" y="364" font-size="13">• The XIAO charges the cell over USB-C (switch ON). Do not charge while worn.</text>
+</svg>
