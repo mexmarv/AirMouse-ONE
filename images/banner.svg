@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420">
+  <defs>
+    <radialGradient id="g1" cx="0.78" cy="0.35" r="0.55"><stop offset="0" stop-color="#ff5fa2" stop-opacity="0.28"/><stop offset="1" stop-color="#ff5fa2" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="0.15" cy="0.9" r="0.55"><stop offset="0" stop-color="#53d3ff" stop-opacity="0.22"/><stop offset="1" stop-color="#53d3ff" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/></pattern>
+  </defs>
+  <rect width="1280" height="420" rx="24" fill="#0b0f19"/>
+  <rect width="1280" height="420" rx="24" fill="url(#grid)"/>
+  <rect width="1280" height="420" rx="24" fill="url(#g1)"/>
+  <rect width="1280" height="420" rx="24" fill="url(#g2)"/>
+
+  <!-- scope traces -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <path d="M0 300 H140 L160 300 170 250 180 300 H330 L345 300 355 240 365 300 H520 L535 300 545 260 555 300 H720 L735 300 745 235 755 300 H1280" stroke="#f2d64b" stroke-opacity="0.85"/>
+    <path d="M0 340 H210 V316 H300 V340 H470 V316 H560 V340 H760 V316 H850 V340 H1280" stroke="#53d3ff" stroke-opacity="0.8"/>
+    <path d="M0 375 C 120 375, 160 360, 240 368 S 420 385, 520 372 S 700 355, 820 370 S 1040 385, 1280 372" stroke="#ff5fa2" stroke-opacity="0.75"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#8f99ae">
+    <text x="1196" y="296">CH1</text><text x="1196" y="336">CH2</text><text x="1196" y="398">CH3</text>
+  </g>
+
+  <!-- title -->
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="72" y="92" font-size="20" fill="#f2d64b" font-weight="600" letter-spacing="2">1993 → 2026</text>
+    <text x="68" y="176" font-size="92" font-weight="800" fill="#ffffff" letter-spacing="-3">AirMouse ONE</text>
+    <text x="72" y="226" font-size="28" fill="#c3cad8">A ring that turns your index finger into a Bluetooth mouse.</text>
+  </g>
+
+  <!-- ring glyph -->
+  <g transform="translate(1040 120)">
+    <circle cx="0" cy="30" r="62" fill="none" stroke="#5b6578" stroke-width="22"/>
+    <rect x="-46" y="-56" width="92" height="56" rx="14" fill="#f2d64b"/>
+    <circle cx="26" cy="-28" r="6" fill="#ff5fa2"/>
+  </g>
+</svg>

@@ -1,38 +1,75 @@
 <p align="center">
-  <img src="images/ring_exploded.png" width="520" alt="AirMouse ONE ring: body and snap-on lid">
-</p>
-
-<h1 align="center">AirMouse ONE</h1>
-
-<p align="center">
-  <b>A ring that turns your index finger into a Bluetooth mouse.</b><br>
-  Point to move · flick to click · hold to drag. No app, no driver.
+  <a href="https://airmouse.net"><img src="images/banner.svg" alt="AirMouse ONE — 1993 to 2026. A ring that turns your index finger into a Bluetooth mouse."></a>
 </p>
 
 <p align="center">
-  <a href="https://airmouse.net"><b>airmouse.net</b> — the story, from 1993 to today</a>
+  <img src="https://img.shields.io/badge/board-XIAO%20nRF52840%20Sense-53d3ff?style=flat-square&labelColor=0b0f19" alt="Board">
+  <img src="https://img.shields.io/badge/link-Bluetooth%20LE%20HID-53d3ff?style=flat-square&labelColor=0b0f19" alt="Bluetooth">
+  <img src="https://img.shields.io/badge/firmware-v1.0-f2d64b?style=flat-square&labelColor=0b0f19" alt="Firmware v1.0">
+  <img src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-ff5fa2?style=flat-square&labelColor=0b0f19" alt="License">
+</p>
+
+<p align="center">
+  <b>Point to move · flick to click · hold to drag.</b> No app, no driver.<br>
+  Free to build for people with special needs and for hobbyists.<br><br>
+  <a href="https://airmouse.net"><b>→ airmouse.net</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#bill-of-materials">Build one</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="#firmware">Firmware</a>
 </p>
 
 ---
 
-## From breath to a fingertip
+<img src="https://img.shields.io/badge/CH1-1993%20·%20Archive-f2d64b?style=flat-square&labelColor=0b0f19" alt="CH1 · 1993">
 
-<img src="images/airmouse-1993.jpg" width="240" align="right" alt="The original AirMouse, 1993">
+## A mouse you controlled with your breath
 
-In **1993** Marvin Nahmias built the first **AirMouse**: a computer mouse you controlled by **blowing**.
-An oxygen mask held six tubes over six microphones (up, down, left, right, left click, right click);
-analog comparators and 74HC logic drove a modified IBM PS/2 mouse on a Windows PC. It won first prize at
-EXPODIC 1993 and first place and medals at Mexico's national youth science and technology contest,
-Expo Inventiva Juvenil '93.
+<img src="images/airmouse-1993.jpg" width="260" align="right" alt="The original AirMouse, Expo Inventiva Juvenil '93">
 
-**AirMouse ONE** is the same idea 33 years later: one tiny board on your finger, a motion sensor instead
-of microphones, Bluetooth instead of a cable.
+In 1993 Marvin Nahmias built **AirMouse**: a hands-free computer mouse operated by **breath**.
+Six green medical-tubing cones inside an oxygen mask funnelled each puff onto its own microphone:
+**up, down, left, right, left click, right click**. Blow into two at once and the cursor moved diagonally.
 
-👉 The full 1993 story, circuit, live demo and photos are at **[airmouse.net](https://airmouse.net)**.
+There was no microcontroller and no software. Analog amplifiers detected each puff, comparators turned it into a
+clean on/off, and a handful of logic chips forged the signals a real mouse makes when its ball rolls. A donated
+IBM PS/2 mouse carried those signals into an unmodified Windows PC.
+
+| 1993 | |
+|---|---|
+| 🏆 **First prize** | EXPODIC 1993, Tec de Monterrey, Campus Estado de México |
+| 🥇 **First place and medals** | Certamen Nacional Juvenil de Ciencia y Tecnología, Expo Inventiva Juvenil '93 |
+
+The full story, the circuit, a live simulation and the original boards are at **[airmouse.net](https://airmouse.net)**.
 
 <br clear="right">
 
-## How you use it
+<p align="center">
+  <a href="https://airmouse.net/#boards"><img src="images/board-physical.jpg" width="250" alt="Physical system board"></a>
+  <a href="https://airmouse.net/#boards"><img src="images/board-electronics.jpg" width="250" alt="Electronic architecture board"></a>
+  <a href="https://airmouse.net/#boards"><img src="images/board-cost.jpg" width="250" alt="Cost and feasibility board"></a>
+</p>
+
+---
+
+<img src="https://img.shields.io/badge/CH2-2026%20·%20AirMouse%20ONE-53d3ff?style=flat-square&labelColor=0b0f19" alt="CH2 · 2026">
+
+## The idea returns, on a fingertip
+
+<p align="center">
+  <img src="images/ring_exploded.png" width="300" alt="AirMouse ONE ring, body and lid">
+  <img src="images/ring_closed.png" width="300" alt="AirMouse ONE ring, closed">
+</p>
+
+Thirty-three years later the microphones became a motion sensor, the cable became Bluetooth, and the mask
+became a ring. One tiny board sits on top of your index finger and pairs as a standard Bluetooth mouse
+named **AirMouse**.
+
+| | 1993 | 2026 |
+|---|---|---|
+| **Gesture** | Breath | A hand and one finger |
+| **Sensing** | Six electret microphones | Six-axis motion sensor |
+| **Threshold** | LM339 comparators | Firmware |
+| **Report** | PS/2 cable | Bluetooth LE HID |
+| **Power** | Bench supply | Rechargeable LiPo |
+
+### How you use it
 
 | Do this | It does |
 |---|---|
@@ -43,9 +80,11 @@ of microphones, Bluetooth instead of a cable.
 
 Switch it on and keep your hand still for about 2 seconds: **red** LED while it calibrates, then **two green
 flashes**. Blinking blue = waiting to pair, solid green = connected.
+Tested on macOS. Windows, Android and iPad should work the same way (standard HID) but are not tested yet.
 
-It pairs as a standard Bluetooth mouse named **AirMouse**. Tested on macOS; Windows, Android and iPad
-should work the same way (standard HID) but have not been tested yet.
+---
+
+<img src="https://img.shields.io/badge/CH3-Build%20one-ff5fa2?style=flat-square&labelColor=0b0f19" alt="CH3 · Build">
 
 ## Bill of materials
 
@@ -62,49 +101,47 @@ Tools: soldering iron with a fine tip, flush cutters, a USB-C data cable.
 
 ## Print the ring
 
-<p>
-  <img src="images/ring_closed.png" width="360" alt="Closed ring">
-  <img src="images/lid_clips.png" width="360" alt="Lid with its two snap clips">
-</p>
+<img src="images/lid_clips.png" width="300" align="right" alt="Lid with its two snap clips">
 
 - File: [`hardware/AirMouse_ONE_V9_20mm.3mf`](hardware/AirMouse_ONE_V9_20mm.3mf) — body + lid on one plate,
   already oriented. Finger hole: **20 mm**.
 - **No supports** (they would fill the clip slots and the switch pocket). Add a **brim** to the body.
-- 0.12–0.16 mm layers, 3 walls, 20 % infill, PETG recommended: the lid clips flex about 2 %.
-- The lid uses a **zero-play wedge latch**: each hook overlaps its ledge by 0.06 mm, so the clips stay
-  slightly bent and pull the lid down tight. It clicks shut and does not rattle.
+- 0.12–0.16 mm layers, 3 walls, 20 % infill. PETG recommended: the lid clips flex about 2 %.
+- The lid uses a **zero-play wedge latch**: each hook overlaps its ledge by 0.06 mm, so the clips stay slightly
+  bent and pull the lid down tight. It clicks shut and does not rattle.
 - Designed on a Creality K2; any 0.4 mm nozzle printer should do.
+
+<br clear="right">
 
 ## Electronics
 
 <p align="center"><img src="images/wiring.svg" width="640" alt="Wiring: LiPo + to switch middle pin, switch outer pin to BAT+, LiPo − to BAT−"></p>
 
-1. **Flash and test the bare board first** (next section) while it is only on USB.
+1. **Flash and test the bare board first** (see [Firmware](#firmware)) while it is only on USB.
 2. **Switch:** cut its pins to about 1.5 mm. Solder one wire to the **middle** pin and one to an **outer** pin.
 3. **Battery red (+)** → switch **middle** pin.
 4. Switch **outer** pin → **BAT+** pad on the back of the XIAO.
 5. **Battery black (−)** → **BAT−** pad on the back of the XIAO.
    ⚠️ The XIAO has **no reverse-polarity protection**. Check red/black twice before you solder.
 6. Put a piece of **Kapton tape** over the back of the board.
-7. **Assemble:** battery flat in the bay (leads toward the back), switch into the side pocket from inside
-   with its lever sticking out (a dot of glue keeps it in place), board into the lid with the **USB-C port
-   through the lid slot**, then lower the lid onto the body and press until **both clips click**.
-   Keep the wires short so nothing gets pinched.
+7. **Assemble:** battery flat in the bay (leads toward the back), switch into the side pocket from inside with its
+   lever sticking out (a dot of glue keeps it in place), board into the lid with the **USB-C port through the lid
+   slot**, then lower the lid onto the body and press until **both clips click**. Keep the wires short so nothing
+   gets pinched.
 8. Switch **ON**, hold still, pair **AirMouse** in your Bluetooth settings.
 
-Charging: plug USB-C in with the switch **ON** (OFF disconnects the battery completely).
-Do not charge while wearing it.
+Charging: plug USB-C in with the switch **ON** (OFF disconnects the battery completely). Do not charge while wearing it.
 
 ## Firmware
 
 [`firmware/AirMouse/AirMouse.ino`](firmware/AirMouse/AirMouse.ino) — one file, fully commented.
 
 **Arduino IDE:** add the board manager URL
-`https://files.seeedstudio.com/arduino/package_seeeduino_boards_index.json`, install
-**Seeed nRF52 Boards 1.1.13** (the non-mbed one), install the library **Seeed Arduino LSM6DS3 2.0.8**,
-select *Seeed XIAO nRF52840 Sense* and upload.
+`https://files.seeedstudio.com/arduino/package_seeeduino_boards_index.json`, install **Seeed nRF52 Boards 1.1.13**
+(the non-mbed one), install the library **Seeed Arduino LSM6DS3 2.0.8**, select *Seeed XIAO nRF52840 Sense*
+and upload.
 
-**Command line:** with `arduino-cli` and the same core + library installed:
+**Command line** (`arduino-cli` with the same core and library):
 
 ```sh
 ./firmware/build.sh            # compile
@@ -113,15 +150,16 @@ select *Seeed XIAO nRF52840 Sense* and upload.
 
 If upload can't find the board, double-tap the reset button to enter the bootloader.
 
-### How it works, in short
-- **Absolute pointing:** gyro rotation is integrated into an aim angle that maps straight to a screen position;
-  the screen edges act as stops, so you re-centre just by pointing.
-- **Axes from gravity:** the accelerometer finds "up", so the ring works even if it sits a bit rotated on the finger.
-- **Click = a sudden, vertical finger flick.** Aiming is never that sudden. Release happens when the finger has
-  come back halfway. The cursor freezes for a moment around each click so it lands where you aimed.
-- **No drift:** the gyro zero point is only measured when the ring is truly still, stored in flash, and slowly
-  refined only after 3 s of total stillness. Every threshold came from recorded sensor data.
-- Want diagnostics? Set `#define DEBUG 1` and open the serial monitor at 115200.
+### How it works
+
+- **Absolute pointing.** Gyro rotation is integrated into an aim angle that maps straight to a screen position.
+  The screen edges act as stops, so you re-centre just by pointing.
+- **Axes from gravity.** The accelerometer finds "up", so the ring works even if it sits a bit rotated on the finger.
+- **Click = a sudden, vertical finger flick.** Aiming is never that sudden. Release happens when the finger has come
+  back halfway. The cursor freezes for a moment around each click so it lands where you aimed.
+- **No drift.** The gyro zero point is measured only when the ring is truly still, stored in flash, and refined
+  only after 3 s of total stillness. Every threshold came from recorded sensor data.
+- Diagnostics: set `#define DEBUG 1` and open the serial monitor at 115200.
 
 ## Status
 
@@ -132,6 +170,8 @@ If upload can't find the board, double-tap the reset button to enter the bootloa
 | Ring V9 | 🖨️ first print in progress |
 | Battery level | reports a fixed 100 % for now |
 
+---
+
 ## License
 
 **[CC BY-NC-SA 4.0](LICENSE)** © 2026 Marvin Nahmias — firmware, 3D files, images and docs (see also [NOTICE](NOTICE)).
@@ -140,10 +180,10 @@ AirMouse ONE is made for **people with special needs and for hobbyists**.
 
 - ✅ Build it, use it, modify it and share it **for free** (personal, educational, accessibility, hobby use).
 - ✅ Credit **AirMouse ONE by Marvin Nahmias** and share your remixes under the same license.
-- ❌ **No commercial use** of AirMouse ONE or any remix of it: no selling devices, kits, printed parts,
-  firmware or services, and no use in a commercial product.
+- ❌ **No commercial use** of AirMouse ONE or any remix of it: no selling devices, kits, printed parts, firmware or
+  services, and no use in a commercial product.
 
 **Commercial use requires my written permission** — contact me through [airmouse.net](https://airmouse.net)
 or [GitHub](https://github.com/mexmarv).
 
-<p align="center"><a href="https://airmouse.net">airmouse.net</a></p>
+<p align="center"><br><a href="https://airmouse.net"><b>airmouse.net</b></a><br><sub>Dedicated to the memory of Dr. Albert Nahmias, who gave AirMouse its mask.</sub></p>
