@@ -134,7 +134,7 @@ If upload can't find the board, double-tap the reset button to enter the bootloa
 
 ## License
 
-**[CC BY-NC-SA 4.0](LICENSE)** © 2026 Marvin Nahmias — firmware, 3D files, images and docs.
+**[CC BY-NC-SA 4.0](LICENSE)** © 2026 Marvin Nahmias — firmware, 3D files, images and docs (see also [NOTICE](NOTICE)).
 
 AirMouse ONE is made for **people with special needs and for hobbyists**.
 

@@ -6,7 +6,7 @@
   Output: Bluetooth LE HID mouse, advertised as "AirMouse"
   Author: Marvin Nahmias
   License: CC BY-NC-SA 4.0 - free for personal, accessibility and hobby use;
-           commercial use only with written permission (see LICENSE)
+           commercial use only with written permission (see LICENSE and NOTICE)
 
   How it is worn and used
     The board sits in a ring on top of the index finger.
