@@ -4,7 +4,9 @@
   ============================================================================
   Board : Seeed XIAO nRF52840 Sense (built-in LSM6DS3 6-axis IMU)
   Output: Bluetooth LE HID mouse, advertised as "AirMouse"
-  Author: Marvin Nahmias - open source
+  Author: Marvin Nahmias
+  License: CC BY-NC-SA 4.0 - free for personal, accessibility and hobby use;
+           commercial use only with written permission (see LICENSE)
 
   How it is worn and used
     The board sits in a ring on top of the index finger.

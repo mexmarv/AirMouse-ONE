@@ -134,6 +134,16 @@ If upload can't find the board, double-tap the reset button to enter the bootloa
 
 ## License
 
-[MIT](LICENSE) © Marvin Nahmias — build it, change it, share it.
+**[CC BY-NC-SA 4.0](LICENSE)** © 2026 Marvin Nahmias — firmware, 3D files, images and docs.
+
+AirMouse ONE is made for **people with special needs and for hobbyists**.
+
+- ✅ Build it, use it, modify it and share it **for free** (personal, educational, accessibility, hobby use).
+- ✅ Credit **AirMouse ONE by Marvin Nahmias** and share your remixes under the same license.
+- ❌ **No commercial use** of AirMouse ONE or any remix of it: no selling devices, kits, printed parts,
+  firmware or services, and no use in a commercial product.
+
+**Commercial use requires my written permission** — contact me through [airmouse.net](https://airmouse.net)
+or [GitHub](https://github.com/mexmarv).
 
 <p align="center"><a href="https://airmouse.net">airmouse.net</a></p>
