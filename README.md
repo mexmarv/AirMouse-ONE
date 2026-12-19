@@ -54,9 +54,10 @@ The full story, the circuit, a live simulation and the original boards are at **
 ## The idea returns, on a fingertip
 
 <p align="center">
-  <img src="images/ring_exploded.png" width="300" alt="AirMouse ONE ring, body and lid">
-  <img src="images/ring_closed.png" width="300" alt="AirMouse ONE ring, closed">
+  <img src="images/ring-finger_side.jpg" width="300" alt="The printed AirMouse ONE ring worn on a finger, side view with the switch window">
+  <img src="images/ring-finger_top.jpg" width="300" alt="The printed ring on a finger, top view into the open battery bay">
 </p>
+<p align="center"><sub>The printed V9 ring (PETG on a Creality K2): side view with the switch window, and the open bay before the lid goes on.</sub></p>
 
 Thirty-three years later the microphones became a motion sensor, the cable became Bluetooth, and the mask
 became a ring. One tiny board sits on top of your index finger and pairs as a standard Bluetooth mouse
@@ -115,6 +116,12 @@ Tools: soldering iron with a fine tip, flush cutters, a USB-C data cable.
 <br clear="right">
 
 ## Electronics
+
+<p align="center">
+  <img src="images/ring-parts.jpg" width="300" alt="Printed body, printed lid and the Seeed XIAO nRF52840 Sense board">
+  <img src="images/ring-assembly_open.jpg" width="300" alt="The XIAO board seated in the lid next to the ring body">
+</p>
+<p align="center"><sub>Body, lid and the XIAO nRF52840 Sense · the board seated in the lid, USB-C through the slot.</sub></p>
 
 <p align="center"><img src="images/wiring.svg" width="640" alt="Wiring: LiPo + to switch middle pin, switch outer pin to BAT+, LiPo − to BAT−"></p>
 
