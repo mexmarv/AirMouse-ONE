@@ -71,17 +71,25 @@ named **AirMouse**.
 | **Report** | PS/2 cable | Bluetooth LE HID |
 | **Power** | Bench supply | Rechargeable LiPo |
 
-### How you use it
+## How to use it
+
+Wear the ring on top of your index finger. Your hand aims, your finger clicks. No buttons and no app: it pairs as a
+normal Bluetooth mouse called **AirMouse**.
+
+<p align="center"><img src="images/gestures.svg" width="100%" alt="The four gestures: point to move, flick down and up to click, flick down, move and lift to drag, shake three times to reset"></p>
 
 | Do this | It does |
 |---|---|
-| **Point** left / right / up / down | The cursor goes where you point (about 18° of turn = screen width, 16° of tilt = height) |
-| **Flick** your finger down and back | Click |
-| Flick down, **keep it down**, move your hand, lift | Drag |
-| **Shake** left-right 3 times | Recalibrate and recentre |
+| **Point**: turn your hand left/right, tilt it up/down | The cursor goes where you point. About 18° of turn crosses the screen width, 16° of tilt the height. The edges act as stops, so pointing back always brings it back. |
+| **Flick** your finger down and back up | Click. Only a sudden flick counts, slow aiming never clicks, and the cursor freezes for a moment so the click lands where you aimed. |
+| Flick down, **keep it down**, move your hand, lift | Drag and drop |
+| **Shake** left-right 3 times, then hold still | Recalibrate and recentre. Use it whenever the cursor starts to drift. |
 
-Switch it on and keep your hand still for about 2 seconds: **red** LED while it calibrates, then **two green
-flashes**. Blinking blue = waiting to pair, solid green = connected.
+**First time:** switch it on and keep your hand still for about 2 seconds: **red** LED while it calibrates, then
+**two green flashes**. Pair "AirMouse" from your computer's Bluetooth settings.
+
+**Lights:** blinking blue = waiting to pair, solid green = connected, short blue flash = click detected.
+
 Tested on macOS. Windows, Android and iPad should work the same way (standard HID) but are not tested yet.
 
 ---

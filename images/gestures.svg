@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ay" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f2d64b"/></marker>
+    <marker id="ac" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#53d3ff"/></marker>
+    <marker id="am" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ff5fa2"/></marker>
+    <marker id="aw" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c3cad8"/></marker>
+    <g id="ring">
+      <rect x="-34" y="-22" width="68" height="40" rx="12" fill="#f2d64b"/>
+      <rect x="-30" y="18" width="60" height="44" rx="14" fill="#5b6578"/>
+      <circle cx="0" cy="42" r="13" fill="#0f1524"/>
+    </g>
+  </defs>
+  <rect width="1200" height="470" rx="24" fill="#0b0f19"/>
+
+  <!-- 1 MOVE -->
+  <g transform="translate(20 20)">
+    <rect width="275" height="430" rx="18" fill="#121a2b" stroke="#2a3550"/>
+    <text x="24" y="44" font-size="15" fill="#53d3ff" font-weight="700" letter-spacing="1.5">1 · MOVE</text>
+    <text x="24" y="80" font-size="28" fill="#fff" font-weight="800">Point</text>
+    <g transform="translate(137 200)">
+      <use href="#ring"/>
+      <path d="M0 -40 V-82" stroke="#53d3ff" stroke-width="5" marker-end="url(#ac)"/>
+      <path d="M0 76 V118" stroke="#53d3ff" stroke-width="5" marker-end="url(#ac)"/>
+      <path d="M-52 20 H-100" stroke="#53d3ff" stroke-width="5" marker-end="url(#ac)"/>
+      <path d="M52 20 H100" stroke="#53d3ff" stroke-width="5" marker-end="url(#ac)"/>
+    </g>
+    <text font-size="16" fill="#c3cad8"><tspan x="24" y="360">Turn or tilt your hand.</tspan><tspan x="24" y="384">The cursor goes where</tspan><tspan x="24" y="408">you point.</tspan></text>
+  </g>
+
+  <!-- 2 CLICK -->
+  <g transform="translate(315 20)">
+    <rect width="275" height="430" rx="18" fill="#121a2b" stroke="#2a3550"/>
+    <text x="24" y="44" font-size="15" fill="#f2d64b" font-weight="700" letter-spacing="1.5">2 · CLICK</text>
+    <text x="24" y="80" font-size="28" fill="#fff" font-weight="800">Flick down, up</text>
+    <g transform="translate(110 190)">
+      <use href="#ring"/>
+      <path d="M62 -30 C 92 0, 92 40, 70 70" fill="none" stroke="#f2d64b" stroke-width="5" marker-end="url(#ay)"/>
+      <path d="M98 74 C 120 40, 120 0, 92 -30" fill="none" stroke="#c3cad8" stroke-width="4" stroke-dasharray="6 6" marker-end="url(#aw)"/>
+      <text x="56" y="104" font-size="14" fill="#f2d64b">down = press</text>
+      <text x="96" y="-44" font-size="14" fill="#c3cad8">up = release</text>
+    </g>
+    <text font-size="16" fill="#c3cad8"><tspan x="24" y="360">A quick flick of the finger,</tspan><tspan x="24" y="384">then back up. The cursor</tspan><tspan x="24" y="408">stays still while you click.</tspan></text>
+  </g>
+
+  <!-- 3 DRAG -->
+  <g transform="translate(610 20)">
+    <rect width="275" height="430" rx="18" fill="#121a2b" stroke="#2a3550"/>
+    <text x="24" y="44" font-size="15" fill="#ff5fa2" font-weight="700" letter-spacing="1.5">3 · DRAG</text>
+    <text x="24" y="80" font-size="28" fill="#fff" font-weight="800">Down, move, up</text>
+    <g transform="translate(70 190)">
+      <use href="#ring"/>
+      <path d="M0 -70 V-36" stroke="#ff5fa2" stroke-width="5" marker-end="url(#am)"/>
+      <path d="M48 20 H150" stroke="#ff5fa2" stroke-width="5" stroke-dasharray="10 7" marker-end="url(#am)"/>
+      <g transform="translate(170 0)"><rect x="-12" y="-8" width="24" height="56" rx="8" fill="none" stroke="#5b6578" stroke-width="3"/></g>
+      <path d="M170 -36 V-74" stroke="#c3cad8" stroke-width="4" marker-end="url(#aw)"/>
+      <text x="-22" y="-80" font-size="14" fill="#ff5fa2">1 flick down, hold</text>
+      <text x="40" y="96" font-size="14" fill="#ff5fa2">2 move your hand</text>
+      <text x="120" y="-84" font-size="14" fill="#c3cad8">3 lift</text>
+    </g>
+    <text font-size="16" fill="#c3cad8"><tspan x="24" y="360">Flick down and keep the</tspan><tspan x="24" y="384">finger down, move, then</tspan><tspan x="24" y="408">lift it to drop.</tspan></text>
+  </g>
+
+  <!-- 4 RECALIBRATE -->
+  <g transform="translate(905 20)">
+    <rect width="275" height="430" rx="18" fill="#121a2b" stroke="#2a3550"/>
+    <text x="24" y="44" font-size="15" fill="#c3cad8" font-weight="700" letter-spacing="1.5">4 · RESET</text>
+    <text x="24" y="80" font-size="28" fill="#fff" font-weight="800">Shake × 3</text>
+    <g transform="translate(137 200)">
+      <use href="#ring"/>
+      <path d="M-100 -60 L-60 -80 L-20 -60 L20 -80 L60 -60 L100 -80" fill="none" stroke="#c3cad8" stroke-width="5" stroke-linejoin="round" marker-end="url(#aw)"/>
+    </g>
+    <text font-size="16" fill="#c3cad8"><tspan x="24" y="360">Shake left-right 3 times,</tspan><tspan x="24" y="384">hold still for the red light,</tspan><tspan x="24" y="408">two green flashes: centred.</tspan></text>
+  </g>
+</svg>
